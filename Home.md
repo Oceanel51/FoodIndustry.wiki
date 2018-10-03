@@ -12,9 +12,9 @@ This mod also adds lots of tech (including new science pack) and achievements. C
 - Biter flesh removal
 
 ### Thanks:
-* **darkfrei** for providing some nice graphics for composter and basic farmland.
-* **Oceanello** for Russian localization.
-* **Xagros**' korean localization: https://mods.factorio.com/mod/XMKTP
+* [**darkfrei**](https://forums.factorio.com/memberlist.php?mode=viewprofile&u=4551) for providing some nice graphics for composter and basic farmland ([darkfrei Mod Portal](https://mods.factorio.com/user/darkfrei)).
+* [**Oceanel**](https://forums.factorio.com/memberlist.php?mode=viewprofile&u=3381) for Russian localization.
+* **Xagros**' korean localization: https://mods.factorio.com/mod/XMKTP ([Xagros Mod Portal](https://mods.factorio.com/user/Xagros))
 
 ### Known Issues:
 * Not compatible with omnifluid
