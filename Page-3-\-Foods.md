@@ -6,6 +6,9 @@
 ![potato](https://github.com/Oceanel51/Food-Industry/blob/master/graphics/icons/items/potato.png)
 ![corn](https://github.com/Oceanel51/Food-Industry/blob/master/graphics/icons/items/corn.png)
 
+![corn](https://github.com/Oceanel51/Food-Industry/blob/master/graphics/icons/items/rapeseed.png)
+![corn](https://github.com/Oceanel51/Food-Industry/blob/master/graphics/icons/items/soy.png)
+
 ![biter-meat](https://github.com/Oceanel51/Food-Industry/blob/master/graphics/icons/items/biter-meat.png)
 
 Will soon updated
