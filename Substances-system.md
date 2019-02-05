@@ -14,8 +14,9 @@ Each substance separately affects the modifiers,:
 Each substance together with others affects modifiers:
 - VMCF,
   - If all "**VMCF**" > 0 then Energy usage -30% (default, can be changed in the mod settings).
-  - If all "**VMCF**" > 50 then Energy usage additionally -10%
-  - If all "**VMCF**" > 80 then Energy usage additionally -10%
+  - If all "**VMCF**" > 30 then Digestion +40
+  - If all "**VMCF**" > 50 then Energy usage additionally -10% (total -40% by default)
+  - If all "**VMCF**" > 80 then Energy usage additionally -10% (total -50% by default)
   - Total: -50% for Energy usage
 - VMC,
 - VM,
