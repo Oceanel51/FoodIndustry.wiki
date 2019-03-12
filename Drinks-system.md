@@ -8,8 +8,9 @@ Drinks consumption depends on player activity (similar to Energy consumption):
 - mining
 - crafting
 - repairing
-- picking [_not working yet_]
+- picking
 - driving
+- shooting [_not working yet_]
 
 
 ### "Thirst"
