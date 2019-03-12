@@ -1,7 +1,7 @@
 After 0.16.31 added a:
 ### "**Drinks consumption system**"
 
-Positive Drinking value influences Energy consumption **-30%** (default, can be changed in the settings)
+Positive Drinking value influences Energy consumption **-30%** (is default, can be changed in the mod settings)
 
 Drinks consumption depends on player activity (similar to Energy consumption):
 - walking
