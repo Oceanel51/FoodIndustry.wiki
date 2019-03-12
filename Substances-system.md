@@ -25,6 +25,7 @@ Each substance together with others affects modifiers:
       - if all > 80 then Energy usage additionally -10% (total -50% by default)
       - Total: -50% for Energy usage
   - If all "**VMCF**" > 30 then Digestion +25%
+  - appends 1% of Energy if "**VMCF**" > 1
 - VMC,
 - VM,
 - VC,
