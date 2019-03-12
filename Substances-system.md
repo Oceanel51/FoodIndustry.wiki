@@ -17,8 +17,8 @@
   - **shooting** if +60% then from ... to ... for 100%;
   - **speed** if +40% then from -0.1 to -2 for 100%
 
-Each substance together with others affects modifiers:
-- ### **VMCF**,
+### Each substance together with others affects modifiers:
+- **VMCF**,
   - affects for Energy usage:
       - if all > 0 then usage -30% (default, can be changed in the mod settings)
       - if all > 50 then Energy usage additionally -10% (total -40% by default)
